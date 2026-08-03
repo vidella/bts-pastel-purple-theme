@@ -31,7 +31,8 @@ A dreamy BTS-inspired dark theme for Visual Studio Code, built around soft paste
 5. Select **BTS Pastel Purple Theme**.
 
 ## Links
-https://marketplace.visualstudio.com/items?itemName=tipandtale.bts-pastel-purple-vscode-theme
+https://marketplace.visualstudio.com/items?itemName=tipandtale.bts-pastel-purple-tipandtale
+
 ## Credits
 
 Created by **@tipandtale**.
