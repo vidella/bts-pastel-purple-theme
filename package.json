@@ -1,0 +1,32 @@
+{
+	"name": "bts-pastel-purple-vscode-theme",
+	"displayName": "BTS Pastel Purple Theme",
+	"description": "A dreamy BTS-inspired dark VS Code theme with pastel purple, lilac, soft mauve, and butter-yellow accents.",
+	"version": "0.0.1",
+	"publisher": "tipandtale",
+	"icon": "images/icon.png",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/vidella/bts-pastel-purple-theme.git"
+	},
+	"homepage": "https://github.com/vidella/bts-pastel-purple-theme",
+	"bugs": {
+		"url": "https://github.com/vidella/bts-pastel-purple-theme/issues"
+	},
+	"license": "MIT",
+	"contributes": {
+		"themes": [
+			{
+				"label": "BTS Pastel Purple Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/BTS Pastel Purple-color-theme.json"
+			}
+		]
+	}
+}
