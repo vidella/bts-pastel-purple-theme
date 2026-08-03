@@ -1,8 +1,8 @@
 {
 "name": "bts-pastel-purple-tipandtale",
-"displayName": "BTS Pastel Purple by tipandtale",
+"displayName": "BTS Pastel Purple Dark Theme",
 "description": "A dreamy BTS-inspired dark VS Code theme with pastel purple, lilac, soft mauve, and butter-yellow accents.",
-"version": "0.0.1",
+"version": "0.0.2",
 "publisher": "tipandtale",
 	"icon": "images/icon.png",
 	"engines": {
